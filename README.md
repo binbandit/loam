@@ -4,7 +4,7 @@ Loam is an open-source, local-first knowledge base built around plain Markdown f
 
 ## Toolchain
 
-- Node.js 26.5.0
+- Node.js 26.15.1
 - pnpm 11.13.1
 - Rust 1.97.1 with Clippy and rustfmt
 - Turborepo 2.10.5
